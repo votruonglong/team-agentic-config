@@ -1,0 +1,6 @@
+# Defense-in-depth: this repo is meant to be generic and shared across projects.
+# Local/project-specific/secret files should never land here even by accident.
+settings.local.json
+*.local.json
+.env
+.env.*

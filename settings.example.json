@@ -1,0 +1,13 @@
+{
+  "//": "Example only — copy the parts you want into the project's own .claude/settings.json. Don't apply this file wholesale, since permission needs differ per project.",
+  "permissions": {
+    "allow": [
+      "Bash(git status)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(npm run lint)",
+      "Bash(npm run test:*)",
+      "Bash(npm run build)"
+    ]
+  }
+}
